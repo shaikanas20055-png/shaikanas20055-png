@@ -1,4 +1,16 @@
-<img width="3666" height="2268" alt="image" src="https://github.com/user-attachments/assets/f23dcff0-04bb-4bab-8f71-d021ba7d47e7" />
+Hey 👋 I'm Alex
+💻 Software Developer | ☕ Java Enthusiast
+
+I enjoy building scalable applications, solving challenging problems, and continuously learning new technologies.
+
+Currently
+🚀 Building Java projects
+📚 Practicing DSA
+🌱 Learning Spring Boot and System Design
+Tech Stack
+Java • Spring Boot • MySQL • MongoDB • Git • GitHub
+
+
 
 
 📫 Connect With Me
