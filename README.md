@@ -1,32 +1,5 @@
-Hi 👋, I'm Anas 
- I am a Software Developer passionate about building efficient, scalable, and reliable applications with Java.
+<img width="3666" height="2268" alt="image" src="https://github.com/user-attachments/assets/f23dcff0-04bb-4bab-8f71-d021ba7d47e7" />
 
-🚀 About Me
- Java Developer
- Currently improving my skills in Data Structures, Algorithms, and System Design
- Interested in Backend Development and Software Engineering
- Love solving problems through clean and maintainable code
- Open to collaborating on Java and open-source projects
- Tech Stack
-  Languages
-    Java
-    SQL
-    JavaScript
-  Backend
-    Spring Boot
-    REST APIs
-  Database
-   MySQL
-   MongoDB
-  Tools
-   Git & GitHub
-   IntelliJ IDEA
-   VS Code
-   Postman
-📊 GitHub Stats
-GitHub Stats
-
-Top Languages
 
 📫 Connect With Me
 GitHub: https://github.com/shaikanas20055-png
