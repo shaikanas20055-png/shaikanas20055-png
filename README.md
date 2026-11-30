@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi 👋, I'm Anas
+ I am a Software Developer passionate about building efficient, scalable, and reliable applications with Java.
 
-<!--
-**shaikanas20055-png/shaikanas20055-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
+ Java Developer
+ Currently improving my skills in Data Structures, Algorithms, and System Design
+ Interested in Backend Development and Software Engineering
+ Love solving problems through clean and maintainable code
+ Open to collaborating on Java and open-source projects
+ Tech Stack
+  Languages
+    Java
+    SQL
+    JavaScript
+  Backend
+    Spring Boot
+    REST APIs
+  Database
+   MySQL
+   MongoDB
+  Tools
+   Git & GitHub
+   IntelliJ IDEA
+   VS Code
+   Postman
+📊 GitHub Stats
+GitHub Stats
 
-Here are some ideas to get you started:
+Top Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Connect With Me
+GitHub: https://github.com/shaikanas20055-png
+"First, solve the problem. Then, write the code"-John Johnson
