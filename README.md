@@ -10,9 +10,6 @@ Currently
 Tech Stack
 Java • Spring Boot • MySQL • MongoDB • Git • GitHub
 
-
-
-
 📫 Connect With Me
 GitHub: https://github.com/shaikanas20055-png
 "First, solve the problem. Then, write the code"-John Johnson
